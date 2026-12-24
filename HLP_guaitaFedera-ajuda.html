@@ -175,7 +175,7 @@ footer.foot .disclaimer{max-width:74ch; margin:12px auto 0; font-size:11px; line
       <span class="cells"><span></span><span></span><span></span><span></span></span>
       <span class="bt">GUAITA<small>FEDERA</small></span>
     </div>
-    <span class="hero-tag">Manual d'ús</span>
+    <span class="hero-tag">Manual d'ús · v0.9.1</span>
     <h1>Federa i coordina els teus models IFC al <em>navegador</em>.</h1>
     <p class="lead">Guaita Federa reuneix diversos fitxers IFC — arquitectura, estructura, instal·lacions — en un sol visor 3D, cadascun amb les seves coordenades reals. Alinea, secciona, audita contra normes BEP/EIR i desa-ho tot en un projecte <span class="mono">.federa.json</span>. Sense servidor ni instal·lació.</p>
   </div>
@@ -194,8 +194,10 @@ footer.foot .disclaimer{max-width:74ch; margin:12px auto 0; font-size:11px; line
       <li><a href="#eines">Seccions, mesura i taula</a></li>
       <li><a href="#vistes">Vistes, colors i notes</a></li>
       <li><a href="#normes">Normes BEP/EIR i auditoria</a></li>
+      <li><a href="#cde">El panell CDE</a></li>
       <li><a href="#desar">Desar la federació</a></li>
       <li><a href="#tecles">Tecles ràpides</a></li>
+      <li><a href="#novetats">Novetats</a></li>
       <li><a href="#problemes">Problemes</a></li>
     </ol>
   </nav>
@@ -236,7 +238,7 @@ footer.foot .disclaimer{max-width:74ch; margin:12px auto 0; font-size:11px; line
           <div class="mcell c"><b>Visor 3D</b>Navegació orbital, gizmo de vistes (O · PL · E · N · S · axo), estils (filferro, transparència, presentació) i disposicions d'1 a 4 vistes.</div>
           <div class="mcell r"><b>Propietats</b>Dades de l'element seleccionat, agrupades, amb el model d'origen i el GUID copiable. Es pot plegar.</div>
         </div>
-        <div class="mrow bot">Superposats: caixa de secció · Desk 2D · alineació · direcció de la llum · mesura · taula d'elements amb exportació CSV</div>
+        <div class="mrow bot">Superposats: caixa de secció · Desk 2D · alineació · direcció de la llum · mesura · taula d'elements amb exportació CSV · panell CDE</div>
       </div>
     </section>
 
@@ -263,7 +265,7 @@ footer.foot .disclaimer{max-width:74ch; margin:12px auto 0; font-size:11px; line
       <table class="tbl">
         <thead><tr><th>Format</th><th>Ús</th></tr></thead>
         <tbody>
-          <tr><td><code>.3dm</code> (Rhino)</td><td>Malla de referència, càrrega sota demanda (rhino3dm).</td></tr>
+          <tr><td><code>.3dm</code> (Rhino)</td><td>Malla de referència. El fitxer ha de portar les malles de renderitzat: desa'l des de Rhino en vista ombrejada.</td></tr>
           <tr><td><code>.obj</code> · <code>.stl</code> · <code>.glb</code></td><td>Malles genèriques de referència.</td></tr>
           <tr><td><code>.dxf</code></td><td>Plànol vectorial com a underlay, amb les seves capes.</td></tr>
           <tr><td><code>.pdf</code> · <code>.png</code> · <code>.jpg</code></td><td>Full a escala sobre un pla (planta o alçat), amb fons opac o transparent.</td></tr>
@@ -296,8 +298,10 @@ footer.foot .disclaimer{max-width:74ch; margin:12px auto 0; font-size:11px; line
         <div class="card"><div class="ci"><svg viewBox="0 0 24 24"><path d="M3 3h18v18H3z"/><path d="M3 9h18M9 3v18"/></svg></div><h4>Caixa de secció</h4><p>Per model: cada model recorda la seva caixa (gir + tres dobles corredisses eix X/Y/Z) i poden estar actives alhora. Seccionar un PDF retalla el full.</p></div>
         <div class="card"><div class="ci"><svg viewBox="0 0 24 24"><path d="M3 17L17 3l4 4L7 21z"/></svg></div><h4>Mesura</h4><p>Amb <kbd>M</kbd>, fes clic en dos punts del model per mesurar la distància. <b>Esborra</b> neteja i <kbd>Esc</kbd> surt.</p></div>
         <div class="card"><div class="ci"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4zM4 10h16M10 10v10"/></svg></div><h4>Taula d'elements</h4><p>Amb <kbd>D</kbd>: llista filtrable de tots els elements. <b>+ Columna</b> (Pset.Propietat) i <b>Exporta CSV</b>.</p></div>
-        <div class="card"><div class="ci"><svg viewBox="0 0 24 24"><path d="M3 3h8v8H3zM13 13h8v8h-8z"/><path d="M3 13h8v8H3z"/></svg></div><h4>Desk · vista 2D</h4><p>Reparteix fulls i models en planta com un paperspace. <b>Reparteix</b> els distribueix en una graella.</p></div>
+        <div class="card"><div class="ci"><svg viewBox="0 0 24 24"><path d="M3 3h8v8H3zM13 13h8v8h-8z"/><path d="M3 13h8v8H3z"/></svg></div><h4>Desk · vista 2D</h4><p>El commutador <b>Model 3D / Desk</b> de la pestanya Models passa del model a un espai 2D en planta amb els fulls. La casella <b>Al desk</b> de cada targeta hi posa el model o el full, i el botó <b>⊞</b> els reparteix en una graella.</p></div>
       </div>
+      <h3>Trama de terra</h3>
+      <p><b>Visualitza → Trama de terra</b> mostra o amaga la quadrícula del terra. <b>Visualitza → Cota de la trama…</b> la puja o la baixa a la cota que vulguis; <b>Torna a z=0.00</b> la deixa a l'origen.</p>
       <div class="note"><div class="nt">Il·luminació</div><b>Direcció de la llum…</b> regula altitud i azimut per al mode presentació amb ombres.</div>
     </section>
 
@@ -332,8 +336,22 @@ footer.foot .disclaimer{max-width:74ch; margin:12px auto 0; font-size:11px; line
       <div class="note"><div class="nt">Informe</div>L'informe d'auditoria es pot obrir com a document a part; les notes també es poden exportar per separat.</div>
     </section>
 
+    <section id="cde">
+      <h2><span class="num">10</span>El panell CDE</h2>
+      <div class="st">Documents i model, de costat</div>
+      <p><b>Visualitza → Panell CDE</b> (tecla <kbd>C</kbd>) obre una versió de <b>guaitaCDE</b> dins la mateixa finestra, sota el visor. Hi gestiones els documents del projecte segons la ISO 19650 i els relaciones amb els elements del model.</p>
+      <ol class="steps">
+        <li>Carrega un model IFC a Federa i prem <kbd>C</kbd>.</li>
+        <li>Al panell, connecta la carpeta del projecte i tria una fase.</li>
+        <li>Selecciona un element al visor: el panell mostra els documents que l'afecten.</li>
+        <li>Quan selecciones un node al CDE, els elements corresponents queden seleccionats i enquadrats al visor.</li>
+      </ol>
+      <div class="note warn"><div class="nt">Versió incrustada</div>El CDE que porta Federa a dins és el 1.2. Per a la gestió completa, fes servir guaitaCDE, que va per la 2.9, com a eina a part.</div>
+      <div class="note"><div class="nt">Navegador</div>Per connectar una carpeta cal Chrome o Edge en un ordinador.</div>
+    </section>
+
     <section id="desar">
-      <h2><span class="num">10</span>Desar la federació</h2>
+      <h2><span class="num">11</span>Desar la federació</h2>
       <div class="st">El projecte .federa.json</div>
       <p><b>Fitxer → Desa la federació…</b> (<kbd>Ctrl</kbd>+<kbd>S</kbd>) genera un <code>.federa.json</code> amb l'origen, la càmera, les notes BCF i, per cada model, el seu hash i el delta d'alineació. Per reobrir-lo, fes <b>Fitxer → Obre una federació desada…</b> i després torna a aportar la geometria.</p>
       <table class="tbl">
@@ -347,7 +365,7 @@ footer.foot .disclaimer{max-width:74ch; margin:12px auto 0; font-size:11px; line
     </section>
 
     <section id="tecles">
-      <h2><span class="num">11</span>Tecles ràpides</h2>
+      <h2><span class="num">12</span>Tecles ràpides</h2>
       <div class="st">Dreceres de teclat</div>
       <table class="tbl">
         <thead><tr><th>Tecla</th><th>Acció</th></tr></thead>
@@ -362,6 +380,7 @@ footer.foot .disclaimer{max-width:74ch; margin:12px auto 0; font-size:11px; line
           <tr><td><kbd>X</kbd></td><td>Mostra-ho tot</td></tr>
           <tr><td><kbd>M</kbd></td><td>Mesura distàncies</td></tr>
           <tr><td><kbd>D</kbd></td><td>Mostra/amaga la taula d'elements</td></tr>
+          <tr><td><kbd>C</kbd></td><td>Mostra/amaga el panell CDE</td></tr>
           <tr><td><kbd>Doble clic</kbd></td><td>Enquadra l'element</td></tr>
           <tr><td><kbd>Ctrl</kbd>/<kbd>Cmd</kbd>+clic</td><td>Afegeix o treu de la selecció</td></tr>
           <tr><td><kbd>Maj</kbd>+arrossega</td><td>Selecciona per rectangle</td></tr>
@@ -370,10 +389,27 @@ footer.foot .disclaimer{max-width:74ch; margin:12px auto 0; font-size:11px; line
       </table>
     </section>
 
+    <section id="novetats">
+      <h2><span class="num">13</span>Novetats</h2>
+      <div class="st">Què ha canviat des de la 0.4</div>
+      <ul style="padding-left:1.2em">
+        <li><b>Panell CDE</b> amb els documents del projecte, connectat amb la selecció del visor.</li>
+        <li><b>Commutador Model 3D / Desk</b> a la pestanya Models.</li>
+        <li><b>Trama de terra</b> que es pot amagar i moure de cota.</li>
+        <li><b>PDF de diverses pàgines:</b> tries quina pàgina vols col·locar i a quina escala.</li>
+        <li><b>Models glTF</b> (<code>.gltf</code>, a més de <code>.glb</code>) com a referència.</li>
+        <li><b>Seccions:</b> els elements tallats surten amb el tall ple de negre, i el botó <b>↺</b> de la caixa de secció treu tots els retalls de cop.</li>
+        <li><b>Unitats corregides (0.9.1):</b> els IFC en mil·límetres, centímetres o peus es mostren ara a la seva mida real.</li>
+        <li><b>Tot incrustat:</b> l'app ja no descarrega cap llibreria ni tipografia i funciona sense connexió.</li>
+      </ul>
+      <div class="note warn"><div class="nt">Federacions desades amb la 0.9 o anteriors</div>Si contenen models que no eren en metres, cal refer-ne l'alineació: el fitxer desat guarda la posició calculada amb la mida antiga.</div>
+    </section>
+
     <section id="problemes">
-      <h2><span class="num">12</span>Problemes</h2>
+      <h2><span class="num">14</span>Problemes</h2>
       <div class="st">Resolució de problemes i preguntes freqüents</div>
       <details><summary>He carregat un IFC però no veig res</summary><div class="db">Prem <kbd>F</kbd> per enquadrar. Comprova que l'ull del model a la pestanya Models estigui actiu i que no hi hagi una caixa de secció retallant-lo.</div></details>
+      <details><summary>El panell CDE no troba cap document de l'element</summary><div class="db">Comprova que hi hagi una carpeta connectada i una fase triada, i que el model obert a Federa estigui donat d'alta en aquella fase del CDE.</div></details>
       <details><summary>Els models no coincideixen en l'espai</summary><div class="db">Fes servir <b>Alinea…</b> a la targeta del model: <b>Georeferenciació</b> si els IFC porten IfcMapConversion/IfcSite, o <b>Encaixa per punts</b> + <b>Afina automàticament (ICP)</b> per afinar. El primer model georeferenciat fixa l'origen comú.</div></details>
       <details><summary>En reobrir la federació em torna a demanar els fitxers</summary><div class="db">És normal: el <code>.federa.json</code> només guarda referències i alineacions, no la geometria. Torna a arrossegar els <code>.ifc</code> (o versions noves amb el mateix nom) i es recol·loquen sols.</div></details>
       <details><summary>Puc usar plànols o núvols de punts com a referència?</summary><div class="db">Sí. Arrossega <code>.dxf</code> (underlay vectorial), <code>.pdf</code>/<code>.png</code>/<code>.jpg</code> (fulls a escala sobre un pla) o <code>.e57</code>/<code>.xyz</code>/<code>.pts</code> (núvols de punts amb submostreig).</div></details>
